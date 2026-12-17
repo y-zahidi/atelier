@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudentApp</string>
+    <string name="app_tagline">Gestion du profil étudiant</string>
+    <string name="accueil_bienvenue">Bienvenue</string>
+    <string name="accueil_message">Retrouvez les filières et complétez votre profil étudiant.</string>
+    <string name="btn_filieres">Explorer les filières</string>
+    <string name="btn_inscription">Créer mon profil</string>
+    <string name="btn_a_propos">À propos</string>
+    <string name="catalogue_entete">Parcours académiques</string>
+    <string name="catalogue_titre">Nos filières</string>
+    <string name="catalogue_sous_titre">Choisissez un parcours qui vous correspond.</string>
+    <string name="filiere_ci1">CI 1</string>
+    <string name="filiere_ci2">CI 2</string>
+    <string name="filiere_ci3">CI 3</string>
+    <string name="filiere_master">Master</string>
+    <string name="filiere_cycle_ingenieur">Cycle ingénieur</string>
+    <string name="filiere_master_info">Informatique</string>
+    <string name="btn_retour">Retour</string>
+    <string name="form_titre">Inscription</string>
+    <string name="form_sous_titre">Renseignez les informations de votre profil.</string>
+    <string name="form_label_nom">Nom complet *</string>
+    <string name="form_hint_nom">Ex. Salma Alami</string>
+    <string name="form_label_email">Adresse e-mail *</string>
+    <string name="form_hint_email">nom@exemple.com</string>
+    <string name="form_label_filiere">Filière</string>
+    <string name="form_label_mode">Mode d’études</string>
+    <string name="mode_presentiel">Présentiel</string>
+    <string name="mode_distance">À distance</string>
+    <string name="check_boursier">Boursier</string>
+    <string name="check_club">Club informatique</string>
+    <string name="form_label_absences">Nombre d’absences</string>
+    <string name="btn_moins">−</string>
+    <string name="btn_plus">+</string>
+    <string name="total_absences">Total des absences : %1$d</string>
+    <string name="btn_valider">Valider mon profil</string>
+    <string name="recap_succes">Profil enregistré</string>
+    <string name="recap_titre">Profil étudiant</string>
+    <string name="recap_sous_titre">Voici le récapitulatif de votre inscription.</string>
+    <string name="btn_retour_accueil">Retour à l’accueil</string>
+</resources>

@@ -1,0 +1,19 @@
+# Gradle / Android build output
+.gradle/
+**/build/
+.kotlin/
+
+# Local Android SDK path
+local.properties
+
+# Android Studio user-specific files
+.idea/
+*.iml
+
+# Generated / machine-specific output
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+Thumbs.db
+.git-import-check/

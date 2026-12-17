@@ -1,0 +1,15 @@
+<resources>
+    <color name="blue_primary">#2563EB</color>
+    <color name="blue_dark">#1D4ED8</color>
+    <color name="blue_soft">#EAF1FF</color>
+    <color name="hero_subtitle">#DCE8FF</color>
+    <color name="ink">#172033</color>
+    <color name="muted">#64748B</color>
+    <color name="bg">#F4F7FB</color>
+    <color name="line">#E2E8F0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="surface_soft">#F1F5F9</color>
+    <color name="green_soft">#DCFCE7</color>
+    <color name="green_dark">#15803D</color>
+</resources>

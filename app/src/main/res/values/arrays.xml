@@ -1,0 +1,9 @@
+<resources>
+    <!-- Valeurs du tableau des filières, affichées par le Spinner -->
+    <string-array name="filiere_options">
+        <item>CI 1</item>
+        <item>CI 2</item>
+        <item>CI 3</item>
+        <item>Master</item>
+    </string-array>
+</resources>

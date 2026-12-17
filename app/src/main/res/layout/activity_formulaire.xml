@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <!-- Formulaire : champs obligatoires, Spinner, RadioGroup, CheckBoxes et compteur d'absences -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="22dp"
+        android:paddingTop="24dp"
+        android:paddingRight="22dp"
+        android:paddingBottom="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/form_titre"
+            android:textColor="@color/ink"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/form_sous_titre"
+            android:textColor="@color/muted"
+            android:textSize="15sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView style="@style/StudentAppLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/form_label_nom" />
+
+            <EditText
+                android:id="@+id/input_nom"
+                style="@style/StudentAppInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/form_hint_nom"
+                android:inputType="textPersonName|textCapWords" />
+
+            <TextView style="@style/StudentAppLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/form_label_email" />
+
+            <EditText
+                android:id="@+id/input_email"
+                style="@style/StudentAppInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/form_hint_email"
+                android:inputType="textEmailAddress" />
+
+            <TextView style="@style/StudentAppLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/form_label_filiere" />
+
+            <Spinner
+                android:id="@+id/spinner_filiere"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_spinner"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp" />
+
+            <TextView style="@style/StudentAppLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/form_label_mode" />
+
+            <RadioGroup
+                android:id="@+id/group_mode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/radio_presentiel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:checked="true"
+                    android:text="@string/mode_presentiel" />
+
+                <RadioButton
+                    android:id="@+id/radio_distance"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/mode_distance" />
+            </RadioGroup>
+
+            <CheckBox
+                android:id="@+id/check_boursier"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/check_boursier" />
+
+            <CheckBox
+                android:id="@+id/check_club"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/check_club" />
+
+            <TextView style="@style/StudentAppLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/form_label_absences" />
+
+            <!-- Compteur d'absences : boutons − / + et TextView (valeur initiale 0) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_moins"
+                    style="@style/StudentAppButton.Secondary"
+                    android:layout_width="64dp"
+                    android:layout_height="52dp"
+                    android:text="@string/btn_moins"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:id="@+id/text_absences"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="12dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/bg_counter"
+                    android:gravity="center"
+                    android:minWidth="72dp"
+                    android:paddingLeft="10dp"
+                    android:paddingTop="8dp"
+                    android:paddingRight="10dp"
+                    android:paddingBottom="8dp"
+                    android:text="0"
+                    android:textColor="@color/ink"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btn_plus"
+                    style="@style/StudentAppButton.Primary"
+                    android:layout_width="64dp"
+                    android:layout_height="52dp"
+                    android:text="@string/btn_plus"
+                    android:textSize="20sp" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Total mis à jour après chaque clic -->
+        <TextView
+            android:id="@+id/text_total"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_total"
+            android:gravity="center"
+            android:padding="14dp"
+            android:textColor="@color/blue_dark"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <!-- Ligne de résumé actualisée à chaque changement de quantité ou de choix -->
+        <TextView
+            android:id="@+id/text_resume"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:textColor="@color/muted"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btn_valider"
+            style="@style/StudentAppButton.Primary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/btn_valider" />
+
+        <Button
+            android:id="@+id/btn_retour"
+            style="@style/StudentAppButton.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/btn_retour" />
+    </LinearLayout>
+</ScrollView>
